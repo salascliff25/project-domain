@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="rm-body">
+  <div id="nav"></div>
+
+  <main class="container">
+    <section class="profile-hero">
+      <div class="profile-cover"></div>
+      <div class="profile-hero-inner">
+        <div class="profile-avatar" id="profile-avatar-slot">U</div>
+        <div class="profile-meta">
+          <h2 id="profile-name">Your Name</h2>
+          <div class="muted small" id="profile-username">@username</div>
+        </div>
+        <div class="profile-actions">
+          <a href="add_recipe.html" class="btn">Add Recipe</a>
+          <button id="btn-cover" type="button" class="btn btn-ghost">Change cover</button>
+          <input id="p-cover" type="file" accept="image/*" style="display:none">
+        </div>
+      </div>
+    </section>
+
+    <nav class="profile-tabs">
+      <button class="p-tab active" data-tab="posts">Posts</button>
+      <button class="p-tab" data-tab="favorites">Favorites</button>
+      <button class="p-tab" data-tab="edit">Edit Profile</button>
+    </nav>
+
+    <section class="profile-content">
+      <div id="tab-posts" class="p-panel active">
+        <div id="myposts" class="card-grid"></div>
+      </div>
+      <div id="tab-favorites" class="p-panel">
+        <div id="fav-grid" class="card-grid"></div>
+      </div>
+      <div id="tab-edit" class="p-panel">
+        <div class="card form-card">
+          <h2>Edit profile</h2>
+          <form id="profile-form" class="stack">
+            <label class="label">Full name</label>
+            <input id="p-name" required>
+            <label class="label">Email</label>
+            <input id="p-email" type="email" required>
+            <label class="label">Avatar (image)</label>
+            <input id="p-avatar" type="file" accept="image/*">
+            <label class="label">Cover photo (image)</label>
+            <input id="p-cover-edit" type="file" accept="image/*">
+            <div class="form-row" style="justify-content:flex-end">
+              <button type="submit" class="btn btn-primary">Save</button>
+              <a href="home.html" class="btn btn-ghost" style="margin-left:8px">Back</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rm-footer"><div class="container">© RecipeMo</div></footer>
+
+  <script src="script.js"></script>
+  <script>App.requireAuthRedirect(); App.initNav(); App.initProfilePage();</script>
+</body>
+</html>

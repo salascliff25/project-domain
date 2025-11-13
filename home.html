@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="nav"></div>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Find and Make the recipes that you love.</h1>
+      <p class="muted">Browse the feed, add your recipes, and share your creations.</p>
+    </div>
+  </section>
+
+  <main class="main container">
+    <aside class="sidebar">
+      <div id="profile-card" class="profile-card"></div>
+      <nav class="sidebar-menu">
+        <a href="home.html" class="link active">Feed</a>
+        <a href="profile.html" class="link">Profile</a>
+        <a href="add_recipe.html" class="link">Add Recipe</a>
+        <a href="admin.html" class="link">Admin</a>
+      </nav>
+      <p class="muted small tip">Tip: Admin approves accounts & recipes before posting publicly.</p>
+    </aside>
+
+    <section class="content">
+      <div id="feed-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="rm-footer">
+    <div class="container">© RecipeMo</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>App.requireAuthRedirect(); App.initNav(); App.renderHome();</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="rm-body">
+  <div id="nav"></div>
+
+  <main class="container" style="max-width:1100px;margin-top:18px">
+    <section class="card form-card">
+      <h2>Admin Dashboard</h2>
+      <p class="muted">Approve or deny pending accounts and recipes.</p>
+    </section>
+
+    <div style="display:flex;gap:18px;margin-top:12px">
+      <div style="flex:1">
+        <h4>Pending Accounts</h4>
+        <div id="pending-users" class="card-grid"></div>
+      </div>
+      <div style="flex:1">
+        <h4>Pending Recipes</h4>
+        <div id="queue-grid" class="card-grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rm-footer"><div class="container">© RecipeMo</div></footer>
+
+  <script src="script.js"></script>
+  <script>App.requireAdminRedirect(); App.initNav(); App.initAdminPage();</script>
+</body>
+</html>

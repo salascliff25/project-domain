@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RecipeMo - Add Recipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="rm-body">
+
+  <div id="nav"></div>
+
+  <main class="container form-page">
+    <div class="card form-card">
+      <h2>Create a new recipe</h2>
+
+      <form id="recipe-form" class="stack">
+        <label class="label">Recipe title *</label>
+        <input id="r-title" required>
+
+        <label class="label">Short description *</label>
+        <textarea id="r-desc" rows="2" required></textarea>
+
+        <label class="label">Category *</label>
+        <select id="r-cat" required>
+          <option value="breakfast">Breakfast</option>
+          <option value="lunch">Lunch</option>
+          <option value="dinner">Dinner</option>
+          <option value="dessert">Dessert</option>
+          <option value="vegan">Vegan</option>
+          <option value="quick">Quick</option>
+        </select>
+
+        <label class="label">Cover image (jpg/png) *</label>
+        <input id="r-cover" type="file" accept="image/*" required>
+
+        <label class="label">Video (mp4) — optional</label>
+        <input id="r-video" type="file" accept="video/*">
+
+        <label class="label">Prep time (e.g., 20 min)</label>
+        <input id="r-prep">
+
+        <label class="label">Serves</label>
+        <input id="r-serves">
+
+        <label class="label">Ingredients*</label>
+        <textarea id="r-ings-bulk" rows="6" placeholder="e.g.\n2 cups flour\n1 tbsp sugar\n1/2 tsp salt" required></textarea>
+
+        <label class="label">Steps (add at least one)</label>
+        <div id="steps" class="list-rows"></div>
+        <div class="row"><button id="add-step" type="button" class="btn btn-ghost">+ Step</button></div>
+
+        <div class="form-row" style="justify-content:flex-end">
+          <button type="submit" class="btn btn-primary">Submit for approval</button>
+          <a href="home.html" class="btn btn-ghost" style="margin-left:8px">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="rm-footer"><div class="container">© RecipeMo</div></footer>
+
+  <script src="script.js"></script>
+  <script>App.requireAuthRedirect(); App.initNav(); App.initAddRecipePage();</script>
+</body>
+</html>

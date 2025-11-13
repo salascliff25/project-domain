@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RecipeMo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="rm-body">
+
+
+
+  <main class="auth-full">
+    <div class="auth-left">
+      <div class="hero-text">
+        <div class="logo-sm">RM</div>
+        <h1>RecipeMo</h1>
+        <p class="muted">Discover and Make your Own RecipeMo.
+        </p>
+      </div>
+      <img alt="food" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1600&q=80&auto=format&fit=crop">
+    </div>
+
+    <aside class="auth-card">
+      <div class="tabs">
+        <button id="tab-login" class="tab active">Login</button>
+        <button id="tab-signup" class="tab">Sign up</button>
+      </div>
+
+      <form id="login-form" class="form">
+        <label class="label">Username</label>
+        <input id="login-username" placeholder="username" required />
+        <label class="label">Password</label>
+        <input id="login-pass" type="password" placeholder="password" required />
+        <label class="small muted"><input id="login-admin" type="checkbox"> Login as admin</label>
+
+        <div class="form-row">
+          <button type="submit" class="btn btn-primary">Login</button>
+        </div>
+
+        <p class="muted small note">Admin account — <strong>admin / admin123</strong></p>
+      </form>
+
+      <form id="signup-form" class="form hidden">
+        <label class="label">Full name</label>
+        <input id="su-name" placeholder="Your full name" required />
+        <label class="label">Username</label>
+        <input id="su-username" placeholder="Choose username" required />
+        <label class="label">Email</label>
+        <input id="su-email" type="email" placeholder="you@example.com" required />
+        <label class="label">Password</label>
+        <input id="su-pass" type="password" placeholder="password" required />
+
+        <div class="form-row">
+          <button type="submit" class="btn btn-primary">Create account</button>
+          <button id="su-cancel" type="button" class="btn btn-ghost">Cancel</button>
+        </div>
+
+        <p class="muted small note">Accounts are created as *pending* and need admin approval to publish recipes.</p>
+      </form>
+    </aside>
+  </main>
+
+  <footer class="rm-footer">
+    <div class="container">© RecipeMo — BRAVO - ITELEC 2 PROJECT</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>App.initAuthPage();</script>
+</body>
+</html>
